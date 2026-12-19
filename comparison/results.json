@@ -1,0 +1,58 @@
+{
+  "summary": [
+    {
+      "method": "DeepONet",
+      "rel_l2": 0.2897332759922886,
+      "max_abs": 0.9091554604764557,
+      "rel_l2_final": 0.39324968431998797,
+      "test_rel_l2": 0.32892513275146484,
+      "data_s": 31.775554387000284,
+      "train_s": 7.000652085000183,
+      "infer_s": 0.0004402388800008339,
+      "new_ic_s": 0.0004402388800008339,
+      "params": 125257.0,
+      "breakeven_vs_single_solver": 223.4179883906495,
+      "breakeven_vs_batched_solver": 1645.2822645519032
+    },
+    {
+      "method": "FNO",
+      "rel_l2": 0.034883832381941184,
+      "max_abs": 0.3178199316401138,
+      "rel_l2_final": 0.06752309770218497,
+      "test_rel_l2": 0.014125480316579342,
+      "data_s": 31.775554387000284,
+      "train_s": 72.82003501900454,
+      "infer_s": 0.001519439659996351,
+      "new_ic_s": 0.001519439659996351,
+      "params": 421077.0,
+      "breakeven_vs_single_solver": 606.4221984086583,
+      "breakeven_vs_batched_solver": 4650.983798611648
+    },
+    {
+      "method": "PINN",
+      "rel_l2": 0.007529598859528756,
+      "max_abs": 0.10233550518751165,
+      "rel_l2_final": 0.015106608349033827,
+      "test_rel_l2": null,
+      "data_s": 0.0,
+      "train_s": 174.1305107449857,
+      "infer_s": 0.0008221423200029676,
+      "new_ic_s": 174.1305107449857,
+      "params": 16897.0,
+      "breakeven_vs_single_solver": null,
+      "breakeven_vs_batched_solver": null
+    },
+    {
+      "method": "Solver (256 pts)",
+      "rel_l2": 0.00692769592096279,
+      "max_abs": 0.0382576539216154,
+      "rel_l2_final": 0.005984265169105247,
+      "new_ic_s": 0.173999255999964,
+      "infer_s": 0.173999255999964
+    }
+  ],
+  "solver_timing": {
+    "solver_single": 0.173999255999964,
+    "solver_batched": 0.024008356829999685
+  }
+}
